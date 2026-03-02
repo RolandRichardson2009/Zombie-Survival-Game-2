@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../Desktop/DungeonCrawlerEngine/DungeonCrawlerEngine.csproj" />
+  <Project Path="../../../Desktop/EnemyDataEngine/EnemyDataEngine.csproj" />
+  <Project Path="CurrentMenuEngine/CurrentMenuEngine.csproj" Id="1f689b2b-d68a-482d-ba0b-7998b2c635ce" />
+  <Project Path="Zombie Survival Game 2/Zombie Survival Game 2.csproj" />
+</Solution>
